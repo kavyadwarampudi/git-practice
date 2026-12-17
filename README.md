@@ -6,3 +6,4 @@ then AI is unavailable. Check provider configuration or try again later. Dismiss
 this showed up
 
  
+Practice note added on branch kavya.
