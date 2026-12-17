@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OPAI — Today Workspace (Wireframe)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B1B1E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5F5E5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E5E1E3',
+        'light-on-secondary-container': '#1C1B1C',
+        'light-tertiary': '#303033',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E4E1E6',
+        'light-on-tertiary-container': '#1B1B1E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF8F8',
+        'light-on-background': '#1C1B1C',
+        'light-surface': '#FDF8F8',
+        'light-surface-dim': '#DDD9D9',
+        'light-surface-bright': '#FDF8F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F2',
+        'light-surface-container': '#F1EDED',
+        'light-surface-container-high': '#EBE7E7',
+        'light-surface-container-highest': '#E5E2E1',
+        'light-on-surface': '#1C1B1C',
+        'light-surface-variant': '#E4E1E7',
+        'light-on-surface-variant': '#47464B',
+        'light-outline': '#77767B',
+        'light-outline-variant': '#C8C5CB',
+        'light-inverse-surface': '#313030',
+        'light-inverse-on-surface': '#F4F0EF',
+        'light-inverse-primary': '#C8C5CA',
+        'dark-primary': '#C8C5CA',
+        'dark-on-primary': '#303033',
+        'dark-primary-container': '#18181B',
+        'dark-on-primary-container': '#E4E1E6',
+        'dark-secondary': '#C9C6C7',
+        'dark-on-secondary': '#313031',
+        'dark-secondary-container': '#474648',
+        'dark-on-secondary-container': '#E5E1E3',
+        'dark-tertiary': '#CBC6BD',
+        'dark-on-tertiary': '#33302A',
+        'dark-tertiary-container': '#33302A',
+        'dark-on-tertiary-container': '#E8E2D9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141313',
+        'dark-on-background': '#E5E2E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#141313',
+        'dark-surface-bright': '#3A3939',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1C1B1C',
+        'dark-surface-container': '#201F20',
+        'dark-surface-container-high': '#2B2A2A',
+        'dark-surface-container-highest': '#353435',
+        'dark-on-surface': '#E5E2E1',
+        'dark-surface-variant': '#47464B',
+        'dark-on-surface-variant': '#C8C5CB',
+        'dark-outline': '#919095',
+        'dark-outline-variant': '#47464B',
+        'dark-inverse-surface': '#E5E2E1',
+        'dark-inverse-on-surface': '#313030',
+        'dark-inverse-primary': '#5F5E61',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'headline': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'title': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'body': ['"Cabin"', 'sans-serif'],
+        'label': ['"Atkinson Hyperlegible"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-[1024px] flex flex-col md:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Mobile Top Bar -->
+    <header class="md:hidden flex items-center justify-between px-gutter-md py-gutter-sm bg-light-surface-container-low border-b border-light-outline-variant">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="font-headline text-title-md text-light-on-surface tracking-tight" data-design-text-token="title-md">OPAI</span>
+        <span class="font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant rounded-sm px-gutter-xs py-gutter-xs" data-design-text-token="label-sm">WIREFRAME</span>
+      </div>
+      <button id="mobile-nav-toggle" type="button" aria-label="Toggle workspace navigation" aria-expanded="false" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+      </button>
+    </header>
+
+    <!-- Left Navigation Rail -->
+    <aside id="workspace-sidebar" class="hidden md:flex md:w-64 md:shrink-0 md:min-h-[1024px] flex-col justify-between bg-light-surface-container-low border-b md:border-b-0 md:border-r border-light-outline-variant p-gutter-md gap-gutter-lg" data-stitch-vh="md:min-h-[1024px]===md:min-h-screen">
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Workspace Brand -->
+        <div class="hidden md:flex items-center justify-between px-gutter-sm pt-gutter-xs">
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">OPAI</span>
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Student &amp; Builder OS</span>
+          </div>
+          <span class="font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant rounded-sm px-gutter-sm py-gutter-xs" data-design-text-token="label-sm">LO-FI</span>
+        </div>
+
+        <!-- Primary Workspace Navigation -->
+        <nav aria-label="Workspace areas">
+          <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="flex flex-col gap-gutter-xs">
+            <li>
+              <a href="#karna" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface hover:bg-light-surface-container-high font-body text-body-md transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">terminal</span>
+                <span data-design-text-token="body-md">KARNA</span>
+              </a>
+            </li>
+            <li>
+              <a href="#today" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">today</span>
+                <span data-design-text-token="label-lg">Today</span>
+              </a>
+            </li>
+            <li>
+              <a href="#academics" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface hover:bg-light-surface-container-high font-body text-body-md transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">school</span>
+                <span data-design-text-token="body-md">Academics</span>
+              </a>
+            </li>
+            <li>
+              <a href="#resume-lab" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface hover:bg-light-surface-container-high font-body text-body-md transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">description</span>
+                <span data-design-text-token="body-md">Resume Lab</span>
+              </a>
+            </li>
+            <li>
+              <a href="#opportunities" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface hover:bg-light-surface-container-high font-body text-body-md transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">work_outline</span>
+                <span data-design-text-token="body-md">Opportunities</span>
+              </a>
+            </li>
+            <li>
+              <a href="#projects-dsa" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface hover:bg-light-surface-container-high font-body text-body-md transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">code</span>
+                <span data-design-text-token="body-md">Projects + DSA</span>
+              </a>
+            </li>
+            <li>
+              <a href="#briefs-knowledge" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-surface hover:bg-light-surface-container-high font-body text-body-md transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">menu_book</span>
+                <span data-design-text-token="body-md">Briefs + Knowledge</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Subtle Workspace Status Footer -->
+      <div class="border-t border-light-outline-variant pt-gutter-md px-gutter-sm flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">FALL SEMESTER · WEEK 12</span>
+        <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">3 priorities active</span>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="flex-1 flex flex-col min-h-[1024px] justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+      <!-- Scrollable Content Area -->
+      <main class="flex-1 w-full max-w-4xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-lg md:py-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Page Header: Clear Title + Single Primary Action -->
+        <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 class="font-headline text-display-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Today</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">Thursday, Dec 17 · Daily priorities and study blocks</p>
+          </div>
+
+          <!-- Primary Action Button -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="self-start sm:self-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">New Task</span>
+          </button>
+        </header>
+
+        <!-- Section 1: Today's Priorities -->
+        <section aria-labelledby="priorities-heading" class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 id="priorities-heading" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Today&#39;s Priorities</h2>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">3 ITEMS</span>
+          </div>
+
+          <ul data-component-id="list-two-line" data-component-type="list" data-component-variant="two-line" class="w-full divide-y divide-light-outline-variant border border-light-outline-variant rounded-md bg-light-surface-container-lowest">
+            <li class="p-gutter-md flex items-start justify-between gap-gutter-md">
+              <label class="flex items-start gap-gutter-md cursor-pointer flex-1">
+                <input type="checkbox" class="mt-1 rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                <span class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-body-lg text-light-on-surface" data-design-text-token="body-lg">Finish CS 229 Problem Set 3</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Academics · Due today, 5:00 PM</span>
+                </span>
+              </label>
+              <span class="font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant rounded-sm px-gutter-sm py-gutter-xs shrink-0" data-design-text-token="label-sm">P1</span>
+            </li>
+
+            <li class="p-gutter-md flex items-start justify-between gap-gutter-md">
+              <label class="flex items-start gap-gutter-md cursor-pointer flex-1">
+                <input type="checkbox" class="mt-1 rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                <span class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-body-lg text-light-on-surface" data-design-text-token="body-lg">Solve 2 Graph BFS/DFS practice problems</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Projects + DSA · 45 min focus block</span>
+                </span>
+              </label>
+              <span class="font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant rounded-sm px-gutter-sm py-gutter-xs shrink-0" data-design-text-token="label-sm">P2</span>
+            </li>
+
+            <li class="p-gutter-md flex items-start justify-between gap-gutter-md">
+              <label class="flex items-start gap-gutter-md cursor-pointer flex-1">
+                <input type="checkbox" class="mt-1 rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                <span class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-body-lg text-light-on-surface" data-design-text-token="body-lg">Refine ML internship bullet points in Resume Lab</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Resume Lab · Draft v2 ready for review</span>
+                </span>
+              </label>
+              <span class="font-label text-label-sm text-light-on-surface-variant border border-light-outline-variant rounded-sm px-gutter-sm py-gutter-xs shrink-0" data-design-text-token="label-sm">P2</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Section 2: Secondary Structured Grid (Study Items + Empty State) -->
+        <section aria-label="Workspace overview" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+          <!-- Populated Structured Card: Upcoming Study & Deadlines -->
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Study &amp; Deadlines</h2>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">NEXT 48H</span>
+            </header>
+            <ul class="flex flex-col gap-gutter-md">
+              <li class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Operating Systems Midterm Review</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant shrink-0" data-design-text-token="label-sm">Fri 10:00</span>
+              </li>
+              <li class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Summer SWE Fellowship Application</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant shrink-0" data-design-text-token="label-sm">Dec 22</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Empty State Card: Briefs + Knowledge -->
+          <article data-component-id="card-empty" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-low border border-dashed border-light-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Briefs + Knowledge</h2>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">EMPTY</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                No briefs pinned for today yet. Ask KARNA below to summarize a lecture, paper, or repository into a structured brief.
+              </p>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Try: &#34;Summarize today&#39;s CS 229 notes&#34;</span>
+          </article>
+
+        </section>
+
+      </main>
+
+      <!-- Pinned Bottom KARNA Prompt Bar -->
+      <footer class="sticky bottom-0 z-10 bg-light-surface border-t border-light-outline-variant px-gutter-md md:px-gutter-xl py-gutter-md">
+        <form class="w-full max-w-4xl mx-auto flex items-center gap-gutter-sm" onsubmit="return false;">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex-1 flex items-center gap-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline px-gutter-md py-gutter-sm focus-within:border-light-primary focus-within:ring-1 focus-within:ring-light-primary">
+            <span class="sr-only font-label text-label-lg" data-design-text-token="label-lg">Ask KARNA</span>
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">terminal</span>
+            <input type="text" placeholder="Ask KARNA to plan a study block, draft a resume bullet, or summarize a brief..." class="w-full border-0 bg-transparent p-0 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+          </label>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="submit" aria-label="Send prompt to KARNA" class="inline-flex items-center justify-center w-10 h-10 shrink-0 rounded bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_upward</span>
+          </button>
+        </form>
+      </footer>
+
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-nav-toggle');
+      var sidebar = document.getElementById('workspace-sidebar');
+      if (toggle && sidebar) {
+        toggle.addEventListener('click', function () {
+          var isHidden = sidebar.classList.contains('hidden');
+          if (isHidden) {
+            sidebar.classList.remove('hidden');
+            sidebar.classList.add('flex');
+            toggle.setAttribute('aria-expanded', 'true');
+          } else {
+            sidebar.classList.add('hidden');
+            sidebar.classList.remove('flex');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+
+</body></html>
