@@ -1,1 +1,5 @@
+ HEAD
 Hello from branch A - edited
+
+Hello from branch B
+practice-conflict
